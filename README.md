@@ -65,9 +65,9 @@ Perform inference on sample sentences and display predicted named entity tags.
 
 ## PROGRAM
 
-### Name: Arunsamy D
+### Name: TAMILSELVI I
 
-### Register Number: 212224240016
+### Register Number: 212224040348
 
 ```python
 class BiLSTMTagger(nn.Module):
